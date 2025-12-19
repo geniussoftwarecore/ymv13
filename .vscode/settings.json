@@ -1,0 +1,6 @@
+{
+"security.allowedUNCHosts": [
+    "vscode-app"
+],
+"cmake.sourceDirectory": "D:/PROJECT/ym03122025/frontend/yaman_hybrid_flutter_app/windows"
+}
